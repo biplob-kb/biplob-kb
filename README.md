@@ -1,5 +1,6 @@
 <a href="https://www.linkedin.com/in/biplob-kumar-barmon/">
-<img src="https://raw.githubusercontent.com/biplob-kb/biplob-kb/main/biplobGithubBanner.gif" />
+<!-- <img src="https://raw.githubusercontent.com/biplob-kb/biplob-kb/main/biplobGithubBanner.gif" /> -->
+<img src="https://raw.githubusercontent.com/biplob-kb/biplob-kb/main/banner.jpg" />
 </a>
 
 <br>
